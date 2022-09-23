@@ -1,1 +1,1 @@
-*[Reuniones](https://github.com/AndreaReyna/ISPC-Fullstack/wiki/Registro-de-reuniones)
+* [Reuniones](https://github.com/AndreaReyna/ISPC-Fullstack/wiki/Registro-de-reuniones)
