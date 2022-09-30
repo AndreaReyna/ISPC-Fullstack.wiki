@@ -4,4 +4,5 @@
 
 
 ### Sprint 0:
-* 22/09/2022: Nos reunimos para comenzar el analisis del proyecto, definir las tareas y los roles que ocupará cada uno. 
+* 22/09/2022: Reunión para comenzar el analisis del proyecto, definir las tareas y los roles que ocupará cada uno. 
+* 29/09/2022: Reunión para continuar la definición de roles y tareas. Organizamos el proyecto dentro de GitHub, cargamos historias y documentación.
