@@ -9,3 +9,4 @@
 
 ### Sprint 1:
 * 10/10/2022: División de tareas para el Sprint 1. Planificación del diseño de la pagina web y el modelo de datos.  
+* 13/10/2022: Trabajamos sobre las tareas asignadas, elaboramos los UML, los html y el diseño de la pagina.  
