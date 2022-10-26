@@ -16,3 +16,4 @@
 
 ### Sprint 2:
 * 19/10/2022: Plannig del Sprint 2. Comenzamos a organizar y trabajar las tareas que debemos realizar durante este Sprint.
+* 24/10/2022: Puesta en común y trabajo sobre las tareas asignadas.
