@@ -20,3 +20,4 @@
 * 28/10/2022: Nos reunimos para debatir y realizar modificaciones en el diagrama de clases. Nos asignamos tareas. 
 * 01/11/2022: Comentamos los avances de cada uno sobre las tareas y seguimos avanzando en conjunto.
 * 04/11/2022: Puesta en común de los avances sobre las historias asignadas. Revisamos en conjunto tareas pendientes. 
+* 09/11/2022: Reunión de estado para revisar los avances de las tareas asignadas. 
