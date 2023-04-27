@@ -1,0 +1,1 @@
+Aca ponemos las ideas para dividir modulos y componentes
