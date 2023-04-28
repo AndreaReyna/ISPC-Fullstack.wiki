@@ -16,3 +16,26 @@ Aca ponemos las ideas para dividir modulos y componentes
 
 * modulo usuario: componente crudUsuarios (podremos usar el mismo que admin? pero sin baja, solo modificacion o agregar datos.), componente ordenes (para ver las ordenes realizadas y el nro de seguimiento)
 
+
+Sugerencias:
+componentes:
+* Navbar separado - Podemos incluirlo dentro de header, pero estaria bueno que este separado porque en otras secciones solo mostrariamos el navbar, ej al estar dentro del form de login, contacto etc
+* Header -> podria contener la barra de busqueda y las opciones de libro, incluso la imagen principal
+* content -> lo llamaria de otra manera, por ejemplo home o panel 
+
+Agregar: 
+Auth -> con login y registro
+Book que cotenga:
+- AllBooks -> podria ser utilziado por panel para mostrar los libros - Podemos omitirlo y utilizar directamente panel
+- BookDetails -> Seria la pagina de un libro en particular, con sus detalles/precio etc
+- EditBook/AddBook (reutilizar form))
+Dashboard -> parte de administración. Incluiria edit/add 
+SaleStatus -> detalle de las compras
+Contact
+
+
+Modulos:
+usuario y admin no irian juntos? Admin no era un rol del usuario?
+
+
+
