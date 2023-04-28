@@ -17,6 +17,12 @@ Aca ponemos las ideas para dividir modulos y componentes
 * modulo usuario: componente crudUsuarios (podremos usar el mismo que admin? pero sin baja, solo modificacion o agregar datos.), componente ordenes (para ver las ordenes realizadas y el nro de seguimiento)
 
 
+
+
+
+***
+
+
 Sugerencias:
 componentes:
 * Navbar separado - Podemos incluirlo dentro de header, pero estaria bueno que este separado porque en otras secciones solo mostrariamos el navbar, ej al estar dentro del form de login, contacto etc
