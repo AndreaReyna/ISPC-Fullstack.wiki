@@ -7,4 +7,7 @@
 Llenamos la planilla con la informacion de los integrantes del equipo y del proyecto para la posterior entrega. 
 
 ## Sprint 1: 
-* 26/04/2023: Conversamos acerca de los nuevos requerimientos del Sprint. Comenzamos a pensar y planificar la estructura de el FrontEnd en Angular y agregamos tareas. 
+* 26/04/2023: Conversamos acerca de los nuevos requerimientos del Sprint. Comenzamos a pensar y planificar la estructura del FrontEnd en Angular y agregamos tareas. Plasmamos ideas en la wiki acerca de como estructurar el proyecto. 
+* 28/04/2023: Creamos ramas develop y sprint1 en github. Comenzamos a trabajar el pasaje de los html a Angular. 
+* 02/05/2023: Puesta en comun de los avances. Creacion de nuevas ramas en github segun las vistas requeridas.
+* 04/05/2023: Puesta en comun de los avances. Trabajo en conjunto en algunas vistas. 
