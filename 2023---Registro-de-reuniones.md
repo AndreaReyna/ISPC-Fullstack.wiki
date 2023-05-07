@@ -11,3 +11,4 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 * 28/04/2023: Creamos ramas develop y sprint1 en github. Comenzamos a trabajar el pasaje de los html a Angular. 
 * 02/05/2023: Puesta en comun de los avances. Creacion de nuevas ramas en github segun las vistas requeridas.
 * 04/05/2023: Puesta en comun de los avances. Trabajo en conjunto en algunas vistas. 
+* 06/05/2023: Actualización de los avances. Nos dividimos las tareas que quedaban como mejorar el detalle de producto, panel de administrador, crear panel de usuario, actualizar el script sql del proyecto. 
