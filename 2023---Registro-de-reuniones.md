@@ -12,3 +12,7 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 * 02/05/2023: Puesta en comun de los avances. Creacion de nuevas ramas en github segun las vistas requeridas.
 * 04/05/2023: Puesta en comun de los avances. Trabajo en conjunto en algunas vistas. 
 * 06/05/2023: Actualización de los avances. Nos dividimos las tareas que quedaban como mejorar el detalle de producto, panel de administrador, crear panel de usuario, actualizar el script sql del proyecto. 
+* 09/05/2023: Retrospectiva de Sprint 1. Nos reunimos para conversar acerca de como nos sentimos con el trabajo del Sprint. Coincidimos en que se lograron las tareas requeridas pero queda bastante trabajo por delante para realizar un producto funcional. Acordamos ser mas claros con las tareas que toma cada uno y la actualizacion de las mismas en el tablero. 
+
+## Sprint 2: 
+* 09/05/2023: Planning del Sprint. Analisis de requerimientos y tareas.
