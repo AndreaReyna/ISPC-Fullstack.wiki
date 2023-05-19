@@ -16,3 +16,7 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 
 ## Sprint 2: 
 * 09/05/2023: Planning del Sprint. Analisis de requerimientos y tareas.
+* 12/05/2023: Nos reunimos para definir que tareas tomaremos. Comenzamos a trabajar en conjunto algunas mejoras de diseño.
+* 22/05/2023: Puesta en comun de los avances. Elaboramos plan de trabajo para continuar tanto el backend con Django como el frontend con el consumo de la api rest mockeada. 
+* 18/05/2023: Nos reunimos para compartir los avances en las diferentes tareas. 
+* 19/05/2023: Mergeamos a develop los avances en las tareas del sprint. 
