@@ -24,4 +24,4 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 
 -Aclaración: Durante este sprint, Fiorella Melgarejo estuvo presente en el analisis de las tareas y la planificación, pero no pudo realizar cambios en el repositorio ya que tuvo inconvenientes tecnicos con su pc, que fueron informados al equipo.
 
-##Sprint 3:
+## Sprint 3:
