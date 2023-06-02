@@ -25,3 +25,8 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 -Aclaración: Durante este sprint, Fiorella Melgarejo estuvo presente en el analisis de las tareas y la planificación, pero no pudo realizar cambios en el repositorio ya que tuvo inconvenientes tecnicos con su pc, que fueron informados al equipo.
 
 ## Sprint 3:
+* 23/05/2023: Planning del Sprint. Analisis de los requerimientos y tareas. División del trabajo. 
+* 26/05/2023: Puesta en comun de los avances.
+* 29/05/2023: Puesta en comun de los avances. Mergeamos trabajo paralelo de back y front y probamos login, hay algunas correcciones que realizar.
+* 31/05/2023: Conversamos acerca de las correcciones realizadas. Volvemos a mergear el trabajo realizado, probamos login y registro. Nuevas correcciones a realizar en logout y login de nuevos usuarios registrados.
+* 02/06/2023: Nos reunimos para probar el funcionamiento de los cambios realizados. Queda funcionando login y registro, por lo que hacemos un merge a develop con la actualización. En paralelo se trabajan mejoras a las vistas y rutas del proyecto. 
