@@ -30,3 +30,10 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 * 29/05/2023: Puesta en comun de los avances. Mergeamos trabajo paralelo de back y front y probamos login, hay algunas correcciones que realizar.
 * 31/05/2023: Conversamos acerca de las correcciones realizadas. Volvemos a mergear el trabajo realizado, probamos login y registro. Nuevas correcciones a realizar en logout y login de nuevos usuarios registrados.
 * 02/06/2023: Nos reunimos para probar el funcionamiento de los cambios realizados. Queda funcionando login y registro, por lo que hacemos un merge a develop con la actualización. En paralelo se trabajan mejoras a las vistas y rutas del proyecto. 
+* 05/06/2023: Retrospectiva del Sprint 3. Consideeramos que cumplimos con las tareas del Sprint de forma adecuada. Hay cosas que nos gustaria mejorar como algunas vistas, principalmente a nivel estetico. Estamos mas atentos al tablero.
+
+## Sprint 4: 
+06/06/2023: Planning del Sprint. Analisis de los nuevos requerimientos. Dividimos tareas para trabajar en paralelo.
+09/06/2023: Conversamos acerca de los avances que fuimos teniendo en las tareas. Se logró avanzar en la vista del carrito y en la funcionalidad de comprar a nivel del front. Con respecto al back, tenemos todos los endpoints listos para ser consumidos. 
+12/06/2023: Nos reunimos nuevamente para poner en comun los avances. Integramos los diferentes cambios y realizamos pruebas en conjunto. Quedan algunos detalles para trabajar, pririncipalmente autenticación y algunas vistas del front. 
+15/06/2023: Puesta en comun de los avances. Nuevas mejoras en el back, con respecto al metodo comprar. 
