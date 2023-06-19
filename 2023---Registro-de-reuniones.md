@@ -37,3 +37,5 @@ Llenamos la planilla con la informacion de los integrantes del equipo y del proy
 * 09/06/2023: Conversamos acerca de los avances que fuimos teniendo en las tareas. Se logró avanzar en la vista del carrito y en la funcionalidad de comprar a nivel del front. Con respecto al back, tenemos todos los endpoints listos para ser consumidos. 
 * 12/06/2023: Nos reunimos nuevamente para poner en comun los avances. Integramos los diferentes cambios y realizamos pruebas en conjunto. Quedan algunos detalles para trabajar, pririncipalmente autenticación y algunas vistas del front. 
 * 15/06/2023: Puesta en comun de los avances. Nuevas mejoras en el back, con respecto al metodo comprar. 
+* 16/06/2023: Integración de avances. Mejoras con respecto al manejo de token en back y front.
+* 19/06/2023: Vista y servicio de pago.
