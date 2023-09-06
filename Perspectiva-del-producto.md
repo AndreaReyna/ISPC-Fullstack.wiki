@@ -1,1 +1,2 @@
-...
+Nuestro cliente plantea la necesidad de buscar y acceder a información detallada sobre cualquier libro. Además, considera que la posibilidad de agregar libros a una lista de deseos, escribir reseñas y asignarles una calificación es realmente útil para un lector ávido.
+Por último, manifiesta que cómo administrador necesita gestionar los artículos para facilitar su uso a modo de biblioteca o librería virtual.
