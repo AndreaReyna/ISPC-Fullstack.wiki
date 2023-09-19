@@ -6,3 +6,4 @@
 
 # Sprint 1
 * 14/09/2023: Planning. Nos reunimos para planificar el Sprint 1, analizamos los requerimientos y comenzamos a trabajar en conjunto el diagrama de relación.
+* 18/09/2023: Trabajamos el mapa de sitio en equipo en Figma, estableciendo los objetivos y el flujo que tendrá la aplicación.
