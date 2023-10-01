@@ -2,4 +2,5 @@
 * [Documentación](https://docs.google.com/document/d/1ZT_979WTgLtUfmZhrykHqLWs_iRyLmRgmV9lXRWEV6A)
 * [Perspectiva del producto](https://github.com/AndreaReyna/ISPC-Fullstack/wiki/Perspectiva-del-producto)
 * [Testing](https://github.com/AndreaReyna/ISPC-Fullstack/wiki/Testing)
+* [Mapa de sitio](https://www.figma.com/file/Re0k54VrDSBCPSvOfUQCZi/Librer%C3%ADa-In47?type=design&node-id=2-8&mode=design)
 * [Video Sprint 1](https://drive.google.com/file/d/1KVDOdsH-xjUkfmHCvV0rBP0xhanS91HC/view)
