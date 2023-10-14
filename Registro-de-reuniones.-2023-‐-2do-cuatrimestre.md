@@ -12,4 +12,4 @@
 * 02/09/2023: Retrospectiva del sprint
 
 # Sprint 2
-*13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en comun de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
+* 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en comun de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
