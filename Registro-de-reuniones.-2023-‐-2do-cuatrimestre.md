@@ -9,3 +9,7 @@
 * 18/09/2023: Trabajamos el mapa de sitio en equipo en Figma, estableciendo los objetivos y el flujo que tendrá la aplicación.
 * 25/09/2023: Revisamos mapa de sitio en conjunto. Trabajamos sobre la consigna de testing del sprint. Trabajamos el diseño de la aplicación en figma y  dividimos tareas.
 * 30/09/2023: Trabajamos en los detalles finales de la entrega del sprint. Revisamos el avance de las tareas y actualizamos la documentación.
+* 02/09/2023: Retrospectiva del sprint
+
+# Sprint 2
+*13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en comun de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
