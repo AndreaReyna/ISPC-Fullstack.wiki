@@ -13,4 +13,4 @@
 
 # Sprint 2
 * 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en comun de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
-* 18/10/2023: Nos reunimos para poner en comun y revisar los avances en las tareas y dividir nuevas tareas para continuar. Conversamos acerca de la estructura del proyecto y los avances
+* 18/10/2023: Nos reunimos para poner en comun y revisar los avances en las tareas. Acordamos como continuar. Conversamos acerca de la estructura del proyecto. 
