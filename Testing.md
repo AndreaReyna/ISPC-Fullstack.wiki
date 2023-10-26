@@ -1,11 +1,9 @@
-
-# Sprint 2:
-* # [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
-
+* # Sprint 2:
+## [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
 
 ***
 
-# Sprint 1:
+* # Sprint 1:
 ### Actividad
 
 | ID | Objetivo                                                                                                       | Prioridad | Trazabilidad                                                                                         | Precondiciones                 | Entradas | Resultados esperados                                                                                                     | Resultados reales |
