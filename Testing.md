@@ -1,13 +1,15 @@
 
 
-* # [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
+* # Link a la actividad:
+
+ [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
 
 
 
 ***
 
 
-* ### Actividad
+### Actividad
 
 | ID | Objetivo                                                                                                       | Prioridad | Trazabilidad                                                                                         | Precondiciones                 | Entradas | Resultados esperados                                                                                                     | Resultados reales |
 |----|----------------------------------------------------------------------------------------------------------------|-----------|-----------------------------------------------------------------------------------------------------|--------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------|-------------------|
