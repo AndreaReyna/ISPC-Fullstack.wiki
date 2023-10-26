@@ -1,3 +1,10 @@
+
+[Actividad de automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
+
+
+
+Tabla actividad:
+
 | ID | Objetivo                                                                                                       | Prioridad | Trazabilidad                                                                                         | Precondiciones                 | Entradas | Resultados esperados                                                                                                     | Resultados reales |
 |----|----------------------------------------------------------------------------------------------------------------|-----------|-----------------------------------------------------------------------------------------------------|--------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------|-------------------|
 | CP1| Ingresar a la app In47 y visualizar el detalle de un libro (Foto, título, valoración, reseña)                  | 1         | Ingresar a la app In47, presionar en un libro                                                        | Aplicación In47 en producción   | -       | Visualización del detalle del libro: Foto, título, valoración, reseña.                                                  |                   |
