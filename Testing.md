@@ -1,9 +1,7 @@
-
-# [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
-
+* # [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
 
 
-# actividad
+* # Actividad
 
 | ID | Objetivo                                                                                                       | Prioridad | Trazabilidad                                                                                         | Precondiciones                 | Entradas | Resultados esperados                                                                                                     | Resultados reales |
 |----|----------------------------------------------------------------------------------------------------------------|-----------|-----------------------------------------------------------------------------------------------------|--------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------|-------------------|
