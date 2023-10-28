@@ -17,3 +17,4 @@
 * 19/10/2023: Hicimos un repaso de lo que tenemos realizado y de las tareas pendientes. 
 * 23/10/2023: Revisamos la implementaciones y resolvimos dudas respecto a como traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
 * 27/10/2023: Discutimos sobre algunos metodos faltantes para mostrar datos adicionales en los detalles del producto.
+* 28/10/2023: Ultimamos detalles de la app para la entrega del MVP final. Definimos las funciones que presentará cada integrante en el video final.
