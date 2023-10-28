@@ -7,14 +7,14 @@
 # Sprint 1
 * 14/09/2023: Planning. Nos reunimos para planificar el Sprint 1, analizamos los requerimientos y comenzamos a trabajar en conjunto el diagrama de relación.
 * 18/09/2023: Trabajamos el mapa de sitio en equipo en Figma, estableciendo los objetivos y el flujo que tendrá la aplicación.
-* 25/09/2023: Revisamos mapa de sitio en conjunto. Trabajamos sobre la consigna de testing del sprint. Trabajamos el diseño de la aplicación en figma y  dividimos tareas.
+* 25/09/2023: Revisamos mapa de sitio en conjunto. Trabajamos sobre la consigna de Testing del sprint. Trabajamos el diseño de la aplicación en figma y  dividimos tareas.
 * 30/09/2023: Trabajamos en los detalles finales de la entrega del sprint. Revisamos el avance de las tareas y actualizamos la documentación.
 * 02/09/2023: Retrospectiva del sprint
 
 # Sprint 2
-* 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en comun de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
-* 18/10/2023: Nos reunimos para poner en comun y revisar los avances en las tareas. Acordamos como continuar. Conversamos acerca de la estructura del proyecto. 
+* 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en común de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
+* 18/10/2023: Nos reunimos para poner en común y revisar los avances en las tareas. Acordamos como continuar. Conversamos acerca de la estructura del proyecto. 
 * 19/10/2023: Hicimos un repaso de lo que tenemos realizado y de las tareas pendientes. 
 * 23/10/2023: Revisamos la implementaciones y resolvimos dudas respecto a como traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
-* 27/10/2023: Discutimos sobre algunos metodos faltantes para mostrar datos adicionales en los detalles del producto.
+* 27/10/2023: Discutimos sobre algunos métodos faltantes para mostrar datos adicionales en los detalles del producto.
 * 28/10/2023: Ultimamos detalles de la app para la entrega del MVP final. Dimos funcionalidad al perfil del usuario. Definimos las funciones que presentará cada integrante en el video final.
