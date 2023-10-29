@@ -29,7 +29,7 @@ _¿Qué pone en riesgo nuestro proyecto?_ La exigencia de las consignas en relac
 * 23/10/2023: Revisamos las implementaciones y resolvimos dudas respecto a cómo traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
 * 27/10/2023: Discutimos sobre algunos métodos faltantes para mostrar datos adicionales en los detalles del producto.
 * 28/10/2023: Ultimamos detalles de la app para la entrega del MVP final. Dimos funcionalidad al perfil del usuario. Definimos las funciones que presentará cada integrante en el video final.
-* 29/10/2023:
+* 29/10/2023: Agregamos métodos para eliminar un libro de una wishlist y la cuenta de un usuario. Revisamos detalles en la wiki y el proyecto en GitHub.
 
 ## Retrospectiva del Sprint
 
