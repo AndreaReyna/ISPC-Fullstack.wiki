@@ -16,11 +16,11 @@ _¿Que pone en riesgo nuestro proyecto?_ La falta de material y una hoja de ruta
 * 25/09/2023: Revisamos mapa de sitio en conjunto. Trabajamos sobre la consigna de Testing del sprint. Trabajamos el diseño de la aplicación en figma y  dividimos tareas.
 * 30/09/2023: Trabajamos en los detalles finales de la entrega del sprint. Revisamos el avance de las tareas y actualizamos la documentación.
 ## Retrospectiva del sprint
-_¿Qué hicimos bien? _ Abordamos el mapa de sitio con minuciosidad para fijar las bases primordiales antes de comenzar el desarrollo.
+_¿Qué hicimos bien?_ Abordamos el mapa de sitio con minuciosidad para fijar las bases primordiales antes de comenzar el desarrollo.
 
-_¿Qué podemos mejorar? _ La comunicación podría ser mejor para definir las reuniones semanales.
+_¿Qué podemos mejorar?_ La comunicación podría ser mejor para definir las reuniones semanales.
 
-_¿Qué pone en riesgo nuestro proyecto? _ La exigencia de las consignas en relación al tiempo para adquirir los conocimientos y los plazos de entrega.
+_¿Qué pone en riesgo nuestro proyecto?_ La exigencia de las consignas en relación al tiempo para adquirir los conocimientos y los plazos de entrega.
 
 # Sprint 2
 * 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en común de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
