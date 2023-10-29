@@ -1,5 +1,7 @@
 * # Sprint 2:
-## [Automatización con Selenium IDE](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
+## [Automatización con Selenium IDE - archivo](https://drive.google.com/file/d/130bpXogogy74GvsJkRO_C48KZSYiJNZI/view?usp=sharing)
+
+## [Video de la actividad](https://drive.google.com/file/d/1DWa4NCIw3AE2TwkLHMbhOk3DDtoDrVbS/view?usp=drive_link)
 
 ***
 
