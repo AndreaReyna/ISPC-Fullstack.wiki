@@ -6,6 +6,8 @@
 
 * ## [Video de la actividad](https://drive.google.com/file/d/1DWa4NCIw3AE2TwkLHMbhOk3DDtoDrVbS/view?usp=drive_link)
 
+* ## [Video de accesibilidad](https://drive.google.com/file/d/1ofxvWh0QYerkJRrAeExPh3m8Wihscpil/view?usp=sharing)
+
 <br>
 
 ***
