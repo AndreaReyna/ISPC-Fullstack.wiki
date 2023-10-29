@@ -5,8 +5,9 @@
 * 04/09/2023: Nos reunimos para cerrar la documentación del proyecto para el sprint 0, para compartir avances y revisar las tareas que agregamos en el tablero.
 ## Retrospectiva del sprint: 
 _¿Que hicimos bien?_ Tomamos las decisiones fundamentales para afrontar el proyecto rápidamente. Definimos con que proyecto continuar eligiendo la Librería Virtual.
-_¿Que podemos mejorar?_ 
-Se estableció una base sólida con requisitos bien definidos y un plan claro para avanzar. Hubo algunas ambigüedades que surgieron más tarde en el desarrollo.
+
+_¿Que podemos mejorar?_ Se estableció una base sólida con requisitos bien definidos y un plan claro para avanzar. Hubo algunas ambigüedades que surgieron más tarde en el desarrollo.
+
 _¿Que pone en riesgo nuestro proyecto?_ La falta de material y una hoja de ruta clara dificulta la planificación de las reuniones y distribución de tareas.
 
 # Sprint 1
