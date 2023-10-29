@@ -24,4 +24,12 @@ _¿Que pone en riesgo nuestro proyecto?_ La falta de material y una hoja de ruta
 * 23/10/2023: Revisamos las implementaciones y resolvimos dudas respecto a cómo traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
 * 27/10/2023: Discutimos sobre algunos métodos faltantes para mostrar datos adicionales en los detalles del producto.
 * 28/10/2023: Ultimamos detalles de la app para la entrega del MVP final. Dimos funcionalidad al perfil del usuario. Definimos las funciones que presentará cada integrante en el video final.
-* 29/10/2023: En este sprint logramos realizar la accesibilidad de la mayoría de las activities, modificar la db para que queden más estéticos los datos. Nos quedaría modificar un poco las view de las activities para darles mejor forma y diseño; poder agregar más libros a la db para tener más opciones para agregar a la wishlist y poder modificar directo de la misma el agregar o quitar alguno.
+* 29/10/2023:
+
+## Retrospectiva del Sprint
+
+¿Que hicimos bien? En este sprint logramos realizar la accesibilidad de la mayoría de las activities, modificar la db para que queden más estéticos los datos.
+
+¿Que podemos mejorar? Nos quedaría modificar un poco las view de las activities para darles mejor forma y diseño; poder agregar más libros a la db para tener más opciones para agregar a la wishlist y poder modificar directo de la misma el agregar o quitar alguno.
+
+¿Que pone en riesgo nuestro proyecto? Algunos problemas  identificados en las pruebas de funcionalidades llevaron a ajustes de última hora por parte de la mayoría del grupo.
