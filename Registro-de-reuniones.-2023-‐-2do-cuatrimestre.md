@@ -13,8 +13,8 @@
 
 # Sprint 2
 * 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en común de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
-* 18/10/2023: Nos reunimos para poner en común y revisar los avances en las tareas. Acordamos como continuar. Conversamos acerca de la estructura del proyecto. 
+* 18/10/2023: Nos reunimos para poner en común y revisar los avances en las tareas. Acordamos cómo continuar. Conversamos acerca de la estructura del proyecto. 
 * 19/10/2023: Hicimos un repaso de lo que tenemos realizado y de las tareas pendientes. 
-* 23/10/2023: Revisamos la implementaciones y resolvimos dudas respecto a como traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
+* 23/10/2023: Revisamos las implementaciones y resolvimos dudas respecto a cómo traer y usar la data desde la DB. Acordamos nuevas tareas y prioridades.
 * 27/10/2023: Discutimos sobre algunos métodos faltantes para mostrar datos adicionales en los detalles del producto.
 * 28/10/2023: Ultimamos detalles de la app para la entrega del MVP final. Dimos funcionalidad al perfil del usuario. Definimos las funciones que presentará cada integrante en el video final.
