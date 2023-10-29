@@ -19,6 +19,10 @@ _¿Que pone en riesgo nuestro proyecto?_ La falta de material y una hoja de ruta
 _¿Qué hicimos bien? _Se logró implementar las características esenciales en el tiempo planificado. 
  Hubo algunas dificultades con la integración de ciertos componentes y se identificaron errores en las pruebas iniciales que requirieron más tiempo del esperado para corregir.
 
+_¿Qué podemos mejorar? _Desarrollar funciones clave, como la búsqueda de libros, visualización de detalles del libro 
+
+_¿Qué pone en riesgo nuestro proyecto? _Hubo algunas dificultades con la integración de ciertos componentes y se identificaron errores en las pruebas iniciales que requirieron más tiempo del esperado para corregir.
+
 # Sprint 2
 * 13/09/2023: Planning. Trabajamos sobre los alcances del Sprint 2. Puesta en común de avances con respecto al material. Dividimos tareas, acordamos trabajar la conexión de la base de datos y completar las activities realizadas en el sprint 1. 
 * 18/10/2023: Nos reunimos para poner en común y revisar los avances en las tareas. Acordamos cómo continuar. Conversamos acerca de la estructura del proyecto. 
