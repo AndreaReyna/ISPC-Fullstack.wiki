@@ -3,8 +3,11 @@
 * 29/08/2023: Nos reunimos para conversar acerca del proyecto y para reorganizar el repositorio de GitHub, creando además el nuevo tablero.
 * 31/08/2023: Analizamos los nuevos requerimientos y definimos el proyecto que vamos a realizar. Planteamos las diferentes tareas del sprint. Avanzamos con la documentación.
 * 04/09/2023: Nos reunimos para cerrar la documentación del proyecto para el sprint 0, para compartir avances y revisar las tareas que agregamos en el tablero.
-* 06/09/2023: Retrospectiva del sprint: Se estableció una base sólida con requisitos bien definidos y un plan claro para avanzar. Hubo algunas ambigüedades que surgieron más tarde en el desarrollo.
-
+## Retrospectiva del sprint: 
+_¿Que hicimos bien?_ Tomamos las decisiones fundamentales para afrontar el proyecto rápidamente. Definimos con que proyecto continuar eligiendo la Librería Virtual.
+_¿Que podemos mejorar?_ 
+Se estableció una base sólida con requisitos bien definidos y un plan claro para avanzar. Hubo algunas ambigüedades que surgieron más tarde en el desarrollo.
+_¿Que pone en riesgo nuestro proyecto?_ La falta de material y una hoja de ruta clara dificulta la planificación de las reuniones y distribución de tareas.
 
 # Sprint 1
 * 14/09/2023: Planning. Nos reunimos para planificar el Sprint 1, analizamos los requerimientos y comenzamos a trabajar en conjunto el diagrama de relación.
