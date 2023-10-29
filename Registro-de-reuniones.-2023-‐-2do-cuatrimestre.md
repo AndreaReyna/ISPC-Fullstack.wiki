@@ -33,8 +33,8 @@ _¿Qué pone en riesgo nuestro proyecto?_ La exigencia de las consignas en relac
 
 ## Retrospectiva del Sprint
 
-¿Que hicimos bien? En este sprint logramos realizar la accesibilidad de la mayoría de las activities, modificar la db para que queden más estéticos los datos.
+_¿Que hicimos bien?_ Las funciones primordiales para completar la MVP fueron abordadas con su debido margen de tiempo contemplando cualquier imponderable que ponga en riesgo los plazos de entrega. El equipo fue solidario con los problemas que cada integrante fue afrontando.
 
-¿Que podemos mejorar? Nos quedaría modificar un poco las view de las activities para darles mejor forma y diseño; poder agregar más libros a la db para tener más opciones para agregar a la wishlist y poder modificar directo de la misma el agregar o quitar alguno.
+_¿Que podemos mejorar?_ El compromiso a la hora de realizar las tareas particulares para mejorar el flujo de trabajo grupal.
 
-¿Que pone en riesgo nuestro proyecto? Algunos problemas  identificados en las pruebas de funcionalidades llevaron a ajustes de última hora por parte de la mayoría del grupo.
+_¿Que pone en riesgo nuestro proyecto?_ Los plazos de entrega en relación al tiempo disponible de cada integrante.
